@@ -44,18 +44,18 @@
   "current": {
     "month": "2026-12",
     "start_date": "2026-12-01",
-    "end_date": "2026-12-05",
-    "users": 0,
-    "sessions": 0,
-    "views": 0
+    "end_date": "2026-12-06",
+    "users": 3,
+    "sessions": 4,
+    "views": 12
   },
   "comparison": {
     "month": "2026-11",
     "start_date": "2026-11-01",
-    "end_date": "2026-11-05",
+    "end_date": "2026-11-06",
     "users": 0,
-    "sessions": 6,
-    "views": 6
+    "sessions": 7,
+    "views": 7
   },
-  "updated_at": "2026-12-06T07:37:30+08:00"
+  "updated_at": "2026-12-07T07:45:09+08:00"
 }
