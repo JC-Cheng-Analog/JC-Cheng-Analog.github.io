@@ -51,19 +51,19 @@
   ],
   "current": {
     "month": "2027-01",
-    "start_date": null,
-    "end_date": null,
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
     "users": 0,
-    "sessions": 0,
-    "views": 0
+    "sessions": 1,
+    "views": 1
   },
   "comparison": {
     "month": "2026-12",
-    "start_date": null,
-    "end_date": null,
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
     "users": 0,
     "sessions": 0,
     "views": 0
   },
-  "updated_at": "2027-01-01T06:57:34+08:00"
+  "updated_at": "2027-01-02T07:00:01+08:00"
 }
